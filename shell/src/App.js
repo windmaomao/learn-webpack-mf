@@ -1,5 +1,6 @@
 import React, { Suspense, useState } from "react";
 const PageA = React.lazy(() => import("pagea/App"));
+const PageB = React.lazy(() => import("pageb/PageB"));
 
 const App = () => {
   const [displayed, setDisplayed] = useState(false);
@@ -27,10 +28,13 @@ const App = () => {
         <button onClick={onDisplay}>display page A</button>
       </div>
       {displayed && (
-        <Suspense fallback={"loading..."}>
+        <Suspense fallback={"loading page a..."}>
           <PageA />
         </Suspense>
       )}
+      <Suspense fallback={"loading page b..."}>
+        <PageB />
+      </Suspense>
     </div>
   );
 };

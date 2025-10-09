@@ -27,10 +27,10 @@ module.exports = {
   plugins: [
     // To learn more about the usage of this plugin, please visit https://webpack.js.org/plugins/module-federation-plugin/
     new ModuleFederationPlugin({
-      name: "pageb",
+      name: "remotes",
       filename: "remoteEntry.js",
       exposes: {
-        "./App": "./src/App",
+        "./PageB": "./src/PageB",
       },
       shared: { react: { singleton: true }, "react-dom": { singleton: true } },
     }),

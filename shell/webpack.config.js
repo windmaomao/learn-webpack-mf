@@ -30,6 +30,7 @@ module.exports = {
       name: "shell",
       remotes: {
         pagea: "pagea@[pageaUrl]/remoteEntry.js",
+        pageb: "remotes@[pagebUrl]/remoteEntry.js",
       },
       shared: { react: { singleton: true }, "react-dom": { singleton: true } },
     }),
