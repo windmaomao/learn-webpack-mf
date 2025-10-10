@@ -1,6 +1,10 @@
 import React from "react";
 
-const App = () => {
+const PageB = () => {
+  const onPrefetch = () => {
+    import('pagea/App')
+  }
+
   return (
     <div
       style={{
@@ -11,8 +15,9 @@ const App = () => {
       }}
     >
       <h1>Page B - v1</h1>
+      <button onClick={onPrefetch}>prefetch page A</button>
     </div>
   );
 };
 
-export default App;
+export default PageB;

@@ -33,6 +33,9 @@ module.exports = {
         "./PageB": "./src/PageB",
       },
       shared: { react: { singleton: true }, "react-dom": { singleton: true } },
+      remotes: {
+        pagea: "pagea@/http://localhost:3002/remoteEntry.js",
+      },
     }),
     new HtmlWebpackPlugin({
       template: "./public/index.html",
